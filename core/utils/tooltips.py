@@ -7,7 +7,9 @@ PRIORITY_TOOLTIP = """Sets the streamer priority. Lower numbers means higher pri
 will be checked more times. If the streamer have those countdowns before their streams actually starts, it's recommended giving \
 them lower priority."""
 
-QUALITY_TOOLTIP = """Choose the stream quality to be downloaded. High tends to choose 720p streams, medium 480p and low 240p."""
+QUALITY_TOOLTIP = (
+    """Choose the stream quality to be downloaded. High tends to choose 720p streams, medium 480p and low 240p."""
+)
 
 WAIT_TOOLTIP = """Choose the time interval for this website to streamers be checked. Choosing low wait times, \
  like 10 seconds, you are at higher risk to be IP blocked. Choose carefully."""

@@ -5,16 +5,17 @@ class dummy_event:
     def GetId(self):
         return self.id
 
+
 def get_unit(size: float) -> str:
-    unit = ''
+    unit = ""
     if size < 1024:
-        unit = 'B'
+        unit = "B"
     elif size < 1_048_576:
-        unit = 'KB'
+        unit = "KB"
     elif size < 1_073_741_824:
-        unit = 'MB'
+        unit = "MB"
     else:
-        unit = 'GB'
+        unit = "GB"
 
     return unit
 
@@ -31,14 +32,13 @@ def get_downloaded_value(size: float) -> float:
 
 
 def get_progress_text(dl_total: float, dl_temp: float, time_diff: float) -> tuple:
-    ''' Returns a tuple (downloaded, speed). '''
-    
+    """Returns a tuple (downloaded, speed)."""
+
     downloaded = get_downloaded_value(dl_total)
     unit_downloaded = get_unit(dl_total)
-    
+
     speed = get_downloaded_value(dl_temp / time_diff)
     speed_unit = get_unit(dl_temp / time_diff)
 
     t = (f"{downloaded:.2f} {unit_downloaded}", f"{speed:.2f} {speed_unit}/s")
     return t
-    

@@ -1,6 +1,7 @@
 import wx
 from wx.lib.mixins.listctrl import ListCtrlAutoWidthMixin
 
+
 class ListCtrl(wx.ListCtrl, ListCtrlAutoWidthMixin):
     def __init__(self, parent):
         wx.ListCtrl.__init__(self, parent, -1, style=wx.LC_REPORT)
@@ -9,13 +10,13 @@ class ListCtrl(wx.ListCtrl, ListCtrlAutoWidthMixin):
         self.SetupColumns()
 
     def SetupColumns(self):
-        ''' Create and configure the columns. '''
+        """Create and configure the columns."""
 
-        self.InsertColumn(0, 'Name', wx.LIST_FORMAT_CENTRE)
-        self.InsertColumn(1, 'Time', wx.LIST_FORMAT_CENTRE)
-        self.InsertColumn(2, 'Quality', wx.LIST_FORMAT_CENTRE)
-        self.InsertColumn(3, 'Size', wx.LIST_FORMAT_CENTRE)
-        self.InsertColumn(4, 'Speed', wx.LIST_FORMAT_CENTRE)
+        self.InsertColumn(0, "Name", wx.LIST_FORMAT_CENTRE)
+        self.InsertColumn(1, "Time", wx.LIST_FORMAT_CENTRE)
+        self.InsertColumn(2, "Quality", wx.LIST_FORMAT_CENTRE)
+        self.InsertColumn(3, "Size", wx.LIST_FORMAT_CENTRE)
+        self.InsertColumn(4, "Speed", wx.LIST_FORMAT_CENTRE)
 
         self.SetColumnWidth(0, 150)
         self.SetColumnWidth(1, 90)

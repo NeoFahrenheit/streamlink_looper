@@ -1,8 +1,9 @@
 from wx import App
-import main_wxframe
+
+from core.frames.main_wxframe import MainFrame
 
 if __name__ == "__main__":
     app = App()
-    frame = main_wxframe.MainFrame(None)
+    frame = MainFrame(None)
     frame.Show()
     app.MainLoop()

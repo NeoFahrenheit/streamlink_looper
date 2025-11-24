@@ -1,0 +1,19 @@
+[project]
+name = "streamlink-looper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pypubsub>=4.0.3",
+    "streamlink>=8.0.0",
+    "wxpython>=4.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.11.0",
+    "flake8>=7.3.0",
+    "isort>=7.0.0",
+    "pre-commit>=4.4.0",
+]

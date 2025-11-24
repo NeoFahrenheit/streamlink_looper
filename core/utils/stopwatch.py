@@ -1,17 +1,18 @@
-'''
+"""
 A simple stopwatch. It will be pinged every second by
 the wx.Timer in the main thread. Since, this is more performant than a standart
 time.time() implementation.
-'''
+"""
 
-class StopWatch():
+
+class StopWatch:
     def __init__(self):
         self.sec = 0
         self.min = 0
         self.hour = 0
 
     def ping(self):
-        ''' Increments this stopwatch by one second. '''
+        """Increments this stopwatch by one second."""
 
         self.sec += 1
         if self.sec > 59:

@@ -1,0 +1,30 @@
+repos:
+-   repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+    -   id: check-yaml
+        types: [yaml]
+    -   id: end-of-file-fixer
+        types: [python]
+    -   id: trailing-whitespace
+        types: [python]
+
+-   repo: https://github.com/PyCQA/isort
+    rev: 7.0.0
+    hooks:
+    -   id: isort
+        description: "Sort imports"
+        language: system
+        types: [python]
+
+-   repo: https://github.com/psf/black
+    rev: 25.11.0
+    hooks:
+    -   id: black
+        args: ['--line-length=120']
+
+-   repo: https://github.com/pylint-dev/pylint
+    rev: v4.0.3
+    hooks:
+    -   id: pylint
+        args: ['--max-line-length=120']
